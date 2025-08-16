@@ -1,0 +1,53 @@
+{
+  "name": "pg-1",
+  "version": "0.0.1",
+  "main": "server.js",
+  "type": "module",
+  "eslintConfig": {
+    "extends": [
+      "./node_modules/standard/eslintrc.json"
+    ]
+  },
+  "scripts": {
+    "dev": "node --watch server.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage --forceExit"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@babel/preset-env": "^7.28.0",
+    "@faker-js/faker": "^9.6.0",
+    "bcryptjs": "^3.0.2",
+    "chalk": "^5.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jest": "^30.0.4",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.2",
+    "pg-format": "^1.0.4"
+  },
+  "devDependencies": {
+    "standard": "^17.1.2",
+    "supertest": "^7.1.3"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.js$": "babel-jest"
+    },
+    "collectCoverageFrom": [
+      "**/*.js"
+    ],
+    "coveragePathIgnorePatterns": [
+      "/node_modules/"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 100,
+        "branches": 100,
+        "functions": 100,
+        "lines": 100
+      }
+    }
+  }
+}
