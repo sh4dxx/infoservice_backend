@@ -1,8 +1,8 @@
 import express from 'express'
 import 'dotenv/config'
-import travelsRoutes from './routes/travels.routes.js'
 import userRoutes from './routes/user.routes.js'
 import authRoutes from './routes/auth.routes.js'
+import categoriasRoutes from './routes/categorias.routes.js'
 
 import { travelLogs } from './middleware/travels.middleware.js'
 
@@ -14,7 +14,7 @@ app.use(travelLogs)
 
 app.use('/api', userRoutes)
 app.use('/api', authRoutes)
-app.use('/api', travelsRoutes)
+app.use('/api', categoriasRoutes)
 
 app.listen(PORT, console.log(`🔥Server is running on http://localhost:${PORT}`))
 
